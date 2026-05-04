@@ -1,0 +1,1 @@
+print("This is for a program of simple calculating tool")
